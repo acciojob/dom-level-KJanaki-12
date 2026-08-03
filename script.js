@@ -2,7 +2,7 @@ const targetElement = document.getElementById('level');
 
 let domLevel = 0;
 
-let currentElement = targetElement;
+let currentElement = targetElement.parentNode;
 if(currentElement){
 	while (currentElement) {
     domLevel++; 
@@ -11,4 +11,4 @@ if(currentElement){
 }
 
 
-alert(`The level of the element is: ${domLevel-1}`);
+alert(`The level of the element is: ${domLevel}`);
